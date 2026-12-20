@@ -27,6 +27,10 @@ function useFetch(loader, deps) {
 
 export { useFetch };
 
+// Pick-up cities offered in the UI; merged with whatever locations the
+// fleet actually has so Tabriz is always selectable.
+const LOCATIONS = ["Tehran", "Tabriz", "Karaj", "Isfahan", "Shiraz", "Mashhad"];
+
 async function toggleFavorite(car, reload) {
   try {
     const res = await api(`/api/cars/${car.id}/favorite`, { method: "POST" });
@@ -67,7 +71,7 @@ export function Home({ user, go }) {
 
   const end = addDaysISO(start, days);
   const total = car ? car.daily_price * days : 0;
-  const locations = [...new Set(cars.map((c) => c.location))];
+  const locations = [...new Set([...LOCATIONS, ...cars.map((c) => c.location)])];
   const dcar = car ? localizeCar(car) : null;
 
   const continueBooking = () => {
@@ -384,7 +388,7 @@ export function Fleet({ user, go }) {
         <Select aria-label={t("Brand")} items={opts(f.brands, t("All brands"))} value={brand} onValueChange={setBrand} />
         <Select aria-label={t("Category")} items={opts(f.categories, t("All categories"))} value={category} onValueChange={setCategory} />
         <Select aria-label={t("Transmission")} items={opts(f.transmissions, t("Any gearbox"))} value={transmission} onValueChange={setTransmission} />
-        <Select aria-label={t("Location")} items={opts(f.locations, t("All cities"))} value={location} onValueChange={setLocation} />
+        <Select aria-label={t("Location")} items={opts([...new Set([...LOCATIONS, ...f.locations])], t("All cities"))} value={location} onValueChange={setLocation} />
         <Select
           aria-label={t("Sort")}
           items={[

@@ -630,7 +630,7 @@ const DATA_FA = {
   "Automatic": "اتوماتیک", "Manual": "دنده‌ای",
   "Petrol": "بنزین", "Diesel": "دیزل", "Electric": "برقی", "Hybrid": "هیبریدی",
   // locations
-  "Tehran": "تهران", "Karaj": "کرج", "Mashhad": "مشهد",
+  "Tehran": "تهران", "Tabriz": "تبریز", "Karaj": "کرج", "Mashhad": "مشهد",
   "Isfahan": "اصفهان", "Shiraz": "شیراز",
   // demo users
   "System Admin": "مدیر سیستم",
