@@ -132,7 +132,7 @@ SEED_CARS = [
      "Manual", "Petrol", "Isfahan", 4.5, "Display, rear camera, parking sensors, electric steering",
      "#0891b2", "An economical choice for daily use and short trips.", 1, "owner"),
     ("Tara Automatic", "Iran Khodro", "Sedan", 2023, 2_100_000, 25_000_000, 1_050_000, 5,
-     "Automatic", "Petrol", "Mashhad", 4.6, "Cruise control, rear camera, keyless start, display",
+     "Automatic", "Petrol", "Tabriz", 4.6, "Cruise control, rear camera, keyless start, display",
      "#db2777", "A comfortable automatic sedan with a quiet cabin for everyday driving.", 1, "admin"),
     ("Volvo EX30", "Volvo", "Electric SUV", 2025, 7_500_000, 110_000_000, 3_750_000, 5,
      "Automatic", "Electric", "Tehran", 4.9, "Panoramic roof, driver assistance, 360-degree camera, fast charging",
